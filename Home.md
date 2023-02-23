@@ -1,5 +1,5 @@
-Initial plan and ideas
+# Initial plan and ideas
 1. Tower defense
 2. Separate components
+3. Small RPG
 
-https://unity.com/how-to/beginner-2D-game-resources
